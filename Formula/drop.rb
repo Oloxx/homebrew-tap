@@ -1,26 +1,26 @@
-# Generado por scripts/update.mjs a partir del SHA256SUMS firmado de v0.15.1.
+# Generado por scripts/update.mjs a partir del SHA256SUMS firmado de v0.16.0.
 # No lo edites a mano: el siguiente update lo pisa.
 class Drop < Formula
   desc "Peer-to-peer file transfer, end-to-end encrypted, with a code you can say aloud"
   homepage "https://drop.oloxx.dev"
-  version "0.15.1"
+  version "0.16.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Oloxx/drop/releases/download/v0.15.1/drop-v0.15.1-macos-arm64.tar.gz"
-      sha256 "8a5764e0b57755df71b6dee05ccdb79108a9f9dbe33ab948fcb36b05f1ef6727"
+      url "https://github.com/Oloxx/drop/releases/download/v0.16.0/drop-v0.16.0-macos-arm64.tar.gz"
+      sha256 "6abeef28b5e782780f9c96a9d1a7a502ab079613802d9f22eb632b0bc87a9b88"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Oloxx/drop/releases/download/v0.15.1/drop-v0.15.1-linux-arm64.tar.gz"
-      sha256 "d2663feac53235c24081e06581528fde1d68f0f6134cf4fef807bc9b2d2aec7f"
+      url "https://github.com/Oloxx/drop/releases/download/v0.16.0/drop-v0.16.0-linux-arm64.tar.gz"
+      sha256 "2facef38cc72ac3b7fae7a630ffe43d4c8e437db8ac14ba4712f67cae5eae069"
     end
     on_intel do
-      url "https://github.com/Oloxx/drop/releases/download/v0.15.1/drop-v0.15.1-linux-x64.tar.gz"
-      sha256 "0e88a55c1472cf2ac7c582c3a55e9d61536c3a888bab507c0383fdcfdd9ab2bb"
+      url "https://github.com/Oloxx/drop/releases/download/v0.16.0/drop-v0.16.0-linux-x64.tar.gz"
+      sha256 "3e55b45d2bdfaeb27b2db72bb3e13f1552f9e8dd70c7c4faf76a7477ae628fda"
     end
   end
 
